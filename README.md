@@ -70,3 +70,6 @@ B.Sc. Data Science student at Uttaranchal University, Dehradun (expected 2027). 
 - [MandiMind AI](https://github.com/jaysompura95/mandimind-ai): crop price forecasting
 - [Data Quality Framework](https://github.com/jaysompura95/data-quality-framework)
 - [JanSetu AI](https://jansetu-ai-iru6e32b3grgzhbsnbmvxv.streamlit.app/): multilingual civic feedback prototype
+
+## 🤖 Week 4: Predictive Analytics
+[Attrition prediction model, notebook and report](Week-4-Predictive-Analytics/)
